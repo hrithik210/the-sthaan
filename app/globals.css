@@ -1,26 +1,43 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --ink: #1a1815; /* warm off-black, measured from the brand poster's wordmark ink */
+  --ochre: #db9624; /* single locked accent, derived from the logo's orange arc */
+  --ochre-strong: #b47b1e; /* hover/active state of the accent */
+  --cream: #f6e9d8; /* page base surface, measured from the brand poster background */
+  --cream-panel: #f9f1e6; /* nav bar / panels, a touch lighter than the page base */
+  --muted: #6b655d; /* secondary text */
+  --hairline: #d7ccbd; /* decorative dividers, the positioning-path connector (not for form inputs: only 1.4:1 against cream, too subtle for a UI boundary) */
+  --field-border: #888076; /* form input borders, 3.3-3.5:1 against cream/cream-panel, clears the WCAG UI-boundary minimum */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-ink: var(--ink);
+  --color-ochre: var(--ochre);
+  --color-ochre-strong: var(--ochre-strong);
+  --color-cream: var(--cream);
+  --color-cream-panel: var(--cream-panel);
+  --color-muted: var(--muted);
+  --color-hairline: var(--hairline);
+  --color-field-border: var(--field-border);
+  --font-display: var(--font-playfair);
+  --font-sans: var(--font-outfit);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Sticky header + backdrop-blur can composite above a later fixed overlay in some
+   browsers regardless of z-index. Simplest robust fix: hide it while a lightbox is open. */
+body.lightbox-open header {
+  visibility: hidden;
 }
