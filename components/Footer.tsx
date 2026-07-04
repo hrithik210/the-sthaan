@@ -14,14 +14,14 @@ export default function Footer() {
         />
         <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-8">
           <a
-            href="https://wa.me/919459662435"
+            href="https://wa.me/918626804674"
             className="inline-flex items-center gap-2 text-cream/90 transition-colors hover:text-cream"
           >
             <WhatsappLogo size={20} />
-            +91 9459662435
+            +91 86268 04674
           </a>
           <a
-            href="tel:+919459662435"
+            href="tel:+918626804674"
             className="inline-flex items-center gap-2 text-cream/90 transition-colors hover:text-cream"
           >
             <Phone size={20} />
