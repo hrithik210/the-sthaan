@@ -18,6 +18,10 @@ export default function Hero() {
       <div className="relative flex min-h-[100dvh] items-center px-6 sm:px-10 lg:px-16">
         <HeroMotion>
           <div className="max-w-lg">
+            <p className="mb-4 flex items-center gap-2 text-xs font-medium uppercase tracking-[0.25em] text-cream/85 sm:text-sm">
+              <span aria-hidden="true">📍</span>
+              Vashisht · Manali, Himachal Pradesh
+            </p>
             <h1 className="font-display text-5xl leading-[1.05] tracking-tight text-cream md:text-6xl lg:text-7xl">
               Sleep Where The Noise Ends.
             </h1>
