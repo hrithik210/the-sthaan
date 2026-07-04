@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Outfit } from "next/font/google";
 import { HERO } from "@/lib/photos";
+import WhatsAppFab from "@/components/WhatsAppFab";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -49,7 +50,10 @@ export default function RootLayout({
       lang="en"
       className={`${playfairDisplay.variable} ${outfit.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <WhatsAppFab />
+      </body>
     </html>
   );
 }
