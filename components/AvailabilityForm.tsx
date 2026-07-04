@@ -32,7 +32,7 @@ export default function AvailabilityForm() {
 
     setError(null);
     const message = `Hi! I'd like to check availability at The Sthaan from ${checkin} to ${checkout} for ${guests} guest(s).`;
-    const url = `https://wa.me/919459662435?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/918626804674?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   }
 
